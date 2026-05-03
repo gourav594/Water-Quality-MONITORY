@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Water Quality Monitoring</title>
+  <link rel="stylesheet" href="global.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>💧 Water Quality Dashboard</h1>
+
+    <div class="card">
+      <h2>Location: Panipat</h2>
+
+      <div class="data">
+        <p>pH Level: <span id="ph">--</span></p>
+        <p>Turbidity: <span id="turbidity">--</span></p>
+        <p>Dissolved Oxygen: <span id="oxygen">--</span></p>
+        <p>Status: <span id="status">--</span></p>
+      </div>
+
+      <button onclick="loadData()">Refresh Data</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
